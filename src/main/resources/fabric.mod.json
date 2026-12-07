@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "chinchulinescore",
+	"version": "${version}",
+	"name": "Chinchulines Core",
+	"description": "Funciones propias del servidor Chinchulines Adventure.",
+	"authors": [
+		"Rafael"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.chinchulines.core.ChinchulinesCore"
+		],
+		"client": [
+			"com.chinchulines.core.client.ChinchulinesCoreClient"
+		]
+	},
+	"mixins": [
+		"chinchulinescore.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"placeholder-api": ">=2.4.0"
+	}
+}
